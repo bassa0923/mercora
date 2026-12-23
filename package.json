@@ -1,8 +1,8 @@
 {
   "name": "mercora",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "A modular monolith e-commerce backend built with NestJS, TypeScript and PostgreSQL",
+  "author": "Saba Megrelishvili",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
